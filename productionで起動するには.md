@@ -81,6 +81,6 @@ httpコンテキストにすでにserverの設定があったらその部分は�
 ```
 
 #　アプリケーションサーバーを起動する。
-`bundle exec unicorn_rails -c config/unicorn.rb -E production`
+`bundle exec unicorn_rails -c config/unicorn/production.rb -E production`
 
 `http://localhost:8080/`にアクセスしてTOPが表示できれば成功。
